@@ -1,0 +1,71 @@
+<view class="page">
+  <view class="memory-card">
+    <view class="memory-top">
+      <view class="memory-title">你的记忆数据</view>
+      <view class="progress-ring">
+        <view class="ring"></view>
+        <view class="ring-inner"></view>
+        <view class="ring-text">72%</view>
+      </view>
+    </view>
+    <view class="memory-metrics">
+      <view class="metric">
+        <view class="metric-value">🔴 28</view>
+        <view class="metric-label">亟待复习</view>
+      </view>
+      <view class="metric">
+        <view class="metric-value">🟡 15</view>
+        <view class="metric-label">模糊不清</view>
+      </view>
+      <view class="metric">
+        <view class="metric-value">🟢 102</view>
+        <view class="metric-label">坚如磐石</view>
+      </view>
+    </view>
+    <view class="memory-bar">
+      <view class="memory-bar-fill"></view>
+    </view>
+  </view>
+
+  <view class="task-card">
+    <view class="task-left">
+      <view class="task-title">今日小目标：消灭 20 个错题</view>
+      <view class="task-sub">进度 5/20</view>
+    </view>
+    <view class="task-right">
+      <view class="task-progress">
+        <view class="task-progress-fill" style="width: 25%;"></view>
+      </view>
+      <view class="task-reward">⭐ +8</view>
+    </view>
+  </view>
+
+  <view class="modes">
+    <view class="mode-card" hover-class="card-pressed" bindtap="onModeTap" data-target="flash">
+      <view class="mode-icon">🃏</view>
+      <view class="mode-content">
+        <view class="mode-title">闪电卡片</view>
+        <view class="mode-subtitle">左右滑动，快速筛选生词</view>
+      </view>
+      <button class="mode-btn" bindtap="onModeTap" data-target="flash">GO</button>
+    </view>
+
+    <view class="mode-card alt" hover-class="card-pressed" bindtap="onModeTap" data-target="audio">
+      <view class="mode-icon">🎧</view>
+      <view class="mode-content">
+        <view class="mode-title">盲听挑战</view>
+        <view class="mode-subtitle">闭上眼睛，只听不看</view>
+      </view>
+      <button class="mode-btn" bindtap="onModeTap" data-target="audio">GO</button>
+    </view>
+
+    <view class="mode-card soft" hover-class="card-pressed" bindtap="onModeTap" data-target="ai">
+      <view class="mode-icon">🤖</view>
+      <view class="mode-content">
+        <view class="mode-title">AI 智能纠错</view>
+        <view class="mode-subtitle">AI 导师带你攻克易混淆长难句</view>
+      </view>
+      <button class="mode-btn" bindtap="onModeTap" data-target="ai">GO</button>
+    </view>
+  </view>
+</view>

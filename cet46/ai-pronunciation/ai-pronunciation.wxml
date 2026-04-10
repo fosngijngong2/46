@@ -1,0 +1,52 @@
+<view class="container">
+  <view class="header">
+    <button class="close-btn" aria-label="Close">✕</button>
+    <view class="progress-bar-container">
+      <view class="progress-bar" style="width: {{progress}}%;"></view>
+    </view>
+  </view>
+
+  <view class="score-wrapper" wx:if="{{showScore}}">
+    <view class="score-card">{{score}}%</view>
+  </view>
+
+  <view class="question-card">
+    <view class="question-text-wrapper">
+      <text
+        wx:for="{{words}}"
+        wx:key="index"
+        class="word {{item.className}}"
+      >{{item.text}}</text>
+    </view>
+    <image
+      class="listen-btn"
+      src="/assets/icons/speaker.svg"
+      mode="aspectFit"
+      bindtap="onTapListen"
+    />
+  </view>
+
+  <view class="ai-feedback-container" wx:if="{{showFeedback}}">
+    <view class="ai-sprite-wrapper">
+      <image class="ai-sprite" src="/assets/ai-sprite.svg" mode="aspectFit" />
+    </view>
+    <view class="ai-bubble">{{suggestionText}}</view>
+  </view>
+
+  <view class="footer-action-wrapper">
+    <view class="record-btn-wrapper">
+      <button
+        class="record-btn {{isRecording ? 'recording' : ''}}"
+        bindlongpress="onHoldToRecordStart"
+        bindtouchend="onHoldToRecordEnd"
+        bindtouchcancel="onHoldToRecordEnd"
+      >{{isRecording ? 'Recording…' : 'Hold to Speak'}}</button>
+      <view class="wave-animation-container" wx:if="{{showWave}}">
+        <view class="wave-bar"></view>
+        <view class="wave-bar"></view>
+        <view class="wave-bar"></view>
+        <view class="wave-bar"></view>
+      </view>
+    </view>
+  </view>
+</view>

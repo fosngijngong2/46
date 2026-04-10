@@ -1,0 +1,144 @@
+page {
+  height: 100%;
+  background: #F7F7F7;
+}
+
+.page {
+  min-height: 100vh;
+  background: #F7F7F7;
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+  padding-bottom: 40rpx;
+}
+
+.profile-header {
+  height: 300rpx;
+  background: #FFED4F;
+  border-bottom-left-radius: 120rpx;
+  border-bottom-right-radius: 120rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.avatar {
+  width: 140rpx;
+  height: 140rpx;
+  border-radius: 50%;
+  background: #FFFFFF;
+  box-shadow: 0 10rpx 20rpx rgba(0, 0, 0, 0.12);
+}
+
+.nickname {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #333333;
+}
+
+.stats-card {
+  margin: -60rpx 28rpx 0;
+  background: #FFFFFF;
+  border-radius: 30rpx;
+  box-shadow: 0 12rpx 22rpx rgba(0, 0, 0, 0.08);
+  padding: 26rpx 20rpx;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  gap: 8rpx;
+}
+
+.stat-value {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #333333;
+}
+
+.stat-label {
+  font-size: 22rpx;
+  color: #666666;
+}
+
+.shop-card {
+  margin: 0 28rpx;
+  background: #FFFFFF;
+  border-radius: 30rpx;
+  box-shadow: 0 12rpx 22rpx rgba(0, 0, 0, 0.08);
+  padding: 24rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.shop-title {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #333333;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18rpx;
+}
+
+.shop-item {
+  background: #FFE5EC;
+  border-radius: 16rpx;
+  padding: 18rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 12rpx;
+  box-shadow: 0 8rpx 14rpx rgba(0, 0, 0, 0.08);
+}
+
+.shop-item.alt {
+  background: #E8F6F6;
+}
+
+.shop-name {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #333333;
+}
+
+.shop-price {
+  font-size: 24rpx;
+  color: #333333;
+  font-weight: 700;
+}
+
+.shop-btn {
+  align-self: flex-start;
+  padding: 6rpx 20rpx;
+  border-radius: 20rpx;
+  background: #67E294;
+  color: #FFFFFF;
+  font-size: 22rpx;
+}
+
+.list-card {
+  margin: 0 28rpx;
+  background: #FFFFFF;
+  border-radius: 30rpx;
+  box-shadow: 0 12rpx 22rpx rgba(0, 0, 0, 0.08);
+  padding: 8rpx 0;
+}
+
+.list-item {
+  padding: 22rpx 24rpx;
+  font-size: 28rpx;
+  color: #333333;
+  border-bottom: 1rpx solid #F1F1F1;
+}
+
+.list-item:last-child {
+  border-bottom: none;
+}

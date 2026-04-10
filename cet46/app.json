@@ -1,0 +1,48 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/review/review",
+    "pages/leaderboard/leaderboard",
+    "pages/profile/profile",
+    "ai-pronunciation/ai-pronunciation"
+  ],
+  "window": {
+    "navigationBarTitleText": "AI 口语导师",
+    "navigationBarBackgroundColor": "#FFED4F",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FFED4F",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#A0A0A0",
+    "selectedColor": "#67E294",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "assets/icons/tab-home.png",
+        "selectedIconPath": "assets/icons/tab-home.png"
+      },
+      {
+        "pagePath": "pages/review/review",
+        "text": "强化",
+        "iconPath": "assets/icons/tab-review.png",
+        "selectedIconPath": "assets/icons/tab-review.png"
+      },
+      {
+        "pagePath": "pages/leaderboard/leaderboard",
+        "text": "排行",
+        "iconPath": "assets/icons/tab-rank.png",
+        "selectedIconPath": "assets/icons/tab-rank.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "assets/icons/tab-profile.png",
+        "selectedIconPath": "assets/icons/tab-profile.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,219 @@
+page {
+  height: 100%;
+  background: #FFED4F;
+}
+
+.page {
+  min-height: 100vh;
+  background: #FFED4F;
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+  padding: 24rpx 24rpx 40rpx;
+  box-sizing: border-box;
+}
+
+.memory-card {
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 26rpx 24rpx;
+  box-shadow: 0 14rpx 24rpx rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.memory-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.memory-title {
+  font-size: 30rpx;
+  font-weight: 800;
+  color: #333333;
+}
+
+.progress-ring {
+  width: 120rpx;
+  height: 120rpx;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(#67E294 0 260deg, #FFE5EC 260deg 360deg);
+  animation: spin 6s linear infinite;
+}
+
+.ring-inner {
+  position: absolute;
+  width: 86rpx;
+  height: 86rpx;
+  border-radius: 50%;
+  background: #FFFFFF;
+}
+
+.ring-text {
+  position: relative;
+  font-size: 22rpx;
+  font-weight: 800;
+  color: #333333;
+}
+
+.memory-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10rpx;
+  text-align: center;
+}
+
+.metric-value {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #333333;
+}
+
+.metric-label {
+  font-size: 22rpx;
+  color: #666666;
+}
+
+.memory-bar {
+  height: 14rpx;
+  background: #F1F1F1;
+  border-radius: 999rpx;
+  overflow: hidden;
+}
+
+.memory-bar-fill {
+  height: 100%;
+  width: 72%;
+  background: linear-gradient(90deg, #67E294, #FFE5EC);
+  border-radius: 999rpx;
+}
+
+.task-card {
+  background: #FFE5EC;
+  border-radius: 24rpx;
+  padding: 20rpx 22rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 12rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+
+.task-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.task-title {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #333333;
+}
+
+.task-sub {
+  font-size: 22rpx;
+  color: #666666;
+}
+
+.task-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8rpx;
+}
+
+.task-progress {
+  width: 160rpx;
+  height: 12rpx;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 999rpx;
+  overflow: hidden;
+}
+
+.task-progress-fill {
+  height: 100%;
+  background: #67E294;
+}
+
+.task-reward {
+  font-size: 22rpx;
+  font-weight: 700;
+  color: #333333;
+}
+
+.modes {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+
+.mode-card {
+  background: #FFFFFF;
+  border-radius: 22rpx;
+  padding: 20rpx;
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  box-shadow: 0 12rpx 20rpx rgba(0, 0, 0, 0.1);
+  transition: transform 0.12s ease;
+}
+
+.mode-card.alt {
+  background: #E8F6F6;
+}
+
+.mode-card.soft {
+  background: #FFF3C7;
+}
+
+.mode-icon {
+  font-size: 36rpx;
+}
+
+.mode-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6rpx;
+}
+
+.mode-title {
+  font-size: 28rpx;
+  font-weight: 800;
+  color: #333333;
+}
+
+.mode-subtitle {
+  font-size: 22rpx;
+  color: #666666;
+}
+
+.mode-btn {
+  padding: 6rpx 18rpx;
+  border-radius: 20rpx;
+  background: #67E294;
+  color: #FFFFFF;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.card-pressed {
+  transform: scale(0.98);
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

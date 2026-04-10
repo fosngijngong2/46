@@ -1,0 +1,50 @@
+<view class="page">
+  <view class="profile-header">
+    <view class="profile-content">
+      <view class="avatar"></view>
+      <view class="nickname">Luna</view>
+    </view>
+  </view>
+
+  <view class="stats-card">
+    <view class="stat-item">
+      <view class="stat-value">🔥 7</view>
+      <view class="stat-label">连胜天数</view>
+    </view>
+    <view class="stat-item">
+      <view class="stat-value">📚 320</view>
+      <view class="stat-label">掌握词汇</view>
+    </view>
+    <view class="stat-item">
+      <view class="stat-value">⭐ 520</view>
+      <view class="stat-label">我的金币</view>
+    </view>
+  </view>
+
+  <view class="shop-card">
+    <view class="shop-title">🛍️ 杂货铺</view>
+    <view class="shop-grid">
+      <view class="shop-item">
+        <view class="shop-name">连胜冻结符</view>
+        <view class="shop-price">⭐ 50</view>
+        <button class="shop-btn">兑换</button>
+      </view>
+      <view class="shop-item alt">
+        <view class="shop-name">错题回放券</view>
+        <view class="shop-price">⭐ 80</view>
+        <button class="shop-btn">兑换</button>
+      </view>
+      <view class="shop-item">
+        <view class="shop-name">发音加速器</view>
+        <view class="shop-price">⭐ 120</view>
+        <button class="shop-btn">兑换</button>
+      </view>
+    </view>
+  </view>
+
+  <view class="list-card">
+    <view class="list-item">设置</view>
+    <view class="list-item">帮助中心</view>
+    <view class="list-item">意见反馈</view>
+  </view>
+</view>

@@ -1,0 +1,74 @@
+<view class="page">
+  <view class="header">
+    <view class="stat">🔥 5</view>
+    <view class="stat">❤️ 5/5</view>
+    <view class="stat">⭐ 120</view>
+  </view>
+
+  <view class="level-switch">
+    <button
+      class="level-btn {{level === 'cet4' ? 'active' : ''}}"
+      data-level="cet4"
+      bindtap="onLevelTap"
+    >四级</button>
+    <button
+      class="level-btn {{level === 'cet6' ? 'active' : ''}}"
+      data-level="cet6"
+      bindtap="onLevelTap"
+    >六级</button>
+  </view>
+
+  <scroll-view class="path" scroll-y="true">
+    <view class="path-inner">
+      <view class="unit-container">
+        <view class="unit-header">
+          <view class="unit-title">Unit 1: 校园日常</view>
+          <view class="unit-subtitle">掌握基础高频词</view>
+        </view>
+
+        <view class="node-stack">
+          <view class="node-row offset-left">
+            <view class="bubble">Start!</view>
+            <view class="node current" bindtap="goToPronunciation">口语闯关</view>
+          </view>
+          <view class="connector done offset-left"></view>
+          <view class="node done offset-right">✔️</view>
+          <view class="connector done offset-right"></view>
+          <view class="node chest offset-left">🎁</view>
+          <view class="connector pending offset-left"></view>
+          <view class="node locked offset-right">🔒</view>
+        </view>
+      </view>
+
+      <view class="unit-container">
+        <view class="unit-header">
+          <view class="unit-title">Unit 2: 旅行计划</view>
+          <view class="unit-subtitle">提升场景表达力</view>
+        </view>
+
+        <view class="node-stack">
+          <view class="node done offset-left">✔️</view>
+          <view class="connector pending offset-left"></view>
+          <view class="node locked offset-right">🔒</view>
+          <view class="connector pending offset-right"></view>
+          <view class="node locked offset-left">🔒</view>
+        </view>
+      </view>
+
+      <view class="unit-container">
+        <view class="unit-header">
+          <view class="unit-title">Unit 3: 翻译排序</view>
+          <view class="unit-subtitle">句型结构快速训练</view>
+        </view>
+
+        <view class="node-stack">
+          <view class="node current offset-right" bindtap="goToQuiz">翻译排序</view>
+          <view class="connector pending offset-right"></view>
+          <view class="node chest offset-left">💰</view>
+          <view class="connector pending offset-left"></view>
+          <view class="node locked offset-right">🔒</view>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+</view>

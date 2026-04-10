@@ -1,0 +1,37 @@
+<view class="container">
+  <view class="header">
+    <button class="close-btn" aria-label="Close">✕</button>
+    <view class="progress-bar-container">
+      <view class="progress-bar" style="width: {{progress}}%;"></view>
+    </view>
+  </view>
+
+  <view class="question-card">
+    <view class="question-text">他成功完成了那个复杂的项目。</view>
+  </view>
+
+  <view class="sort-list-container {{listShake ? 'shake' : ''}}">
+    <view
+      class="sort-item {{item.isDragging ? 'dragging' : ''}}"
+      wx:for="{{wordList}}"
+      wx:key="id"
+      data-index="{{index}}"
+      style="{{item.id === draggingId ? 'transform: translateY(' + dragOffsetY + 'px) scale(1.02); z-index: 2;' : ''}}"
+      bindtouchstart="onDragStart"
+      bindtouchmove="onDragMove"
+      bindtouchend="onDragEnd"
+      bindtouchcancel="onDragEnd"
+    >
+      <view class="word-text">{{item.text}}</view>
+      <view class="drag-handle">≡</view>
+    </view>
+  </view>
+
+  <view class="ai-feedback-container" wx:if="{{showTip}}">
+    <view class="ai-bubble">{{tipText}}</view>
+  </view>
+
+  <view class="footer-action">
+    <button class="check-btn {{checkState}}" bindtap="onCheck">{{checkLabel}}</button>
+  </view>
+</view>

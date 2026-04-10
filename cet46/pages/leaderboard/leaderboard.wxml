@@ -1,0 +1,18 @@
+<view class="page">
+  <view class="podium">
+    <view class="podium-card second">#2</view>
+    <view class="podium-card first">#1</view>
+    <view class="podium-card third">#3</view>
+  </view>
+
+  <scroll-view class="list" scroll-y="true">
+    <view class="rank-item" wx:for="{{ranks}}" wx:key="id">
+      <view class="rank-num">{{item.rank}}</view>
+      <view class="rank-user">
+        <view class="avatar"></view>
+        <view class="nickname">{{item.name}}</view>
+      </view>
+      <view class="rank-score">⭐ {{item.score}}</view>
+    </view>
+  </scroll-view>
+</view>
